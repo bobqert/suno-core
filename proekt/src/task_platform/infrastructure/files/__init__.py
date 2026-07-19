@@ -1,0 +1,1 @@
+"""Safe managed filesystem operations."""
